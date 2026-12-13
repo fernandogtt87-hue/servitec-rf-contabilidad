@@ -2,10 +2,10 @@
   "name": "ServiTéc RF · Contabilidad",
   "short_name": "ServiTéc RF",
   "start_url": "./index.html",
+  "scope": "./",
   "display": "standalone",
-  "background_color": "#14232e",
-  "theme_color": "#14232e",
-  "orientation": "portrait",
+  "background_color": "#0b1220",
+  "theme_color": "#0b1220",
   "icons": [
     {
       "src": "icons/icon-192.png",
